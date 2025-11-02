@@ -1,0 +1,293 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f4f4f4;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 30px; /* Пространство между формами */
+    flex-wrap: wrap; /* Позволяет формам переноситься на новую строку на малых экранах */
+}
+
+.auth-form {
+    width: 400px; /* Фиксированная ширина для каждой формы */
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    margin-top: 0;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    width: 100%;
+    background-color: #007bff;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.status-message {
+    margin-top: 15px;
+    font-size: 0.9em;
+    text-align: center;
+}
+
+.success {
+    color: green;
+}
+
+.error {
+    color: red;
+}
+
+
+#category-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.category-item {
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 15px;
+    width: 200px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.category-item h3 {
+    margin-top: 0;
+}
+
+.category-item img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.category-item-actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.category-item-actions button {
+    width: 48%;
+    padding: 5px;
+    font-size: 14px;
+}
+
+.btn-edit {
+    background-color: #ffc107; /* Желтый */
+}
+.btn-edit:hover {
+    background-color: #e0a800;
+}
+
+.btn-delete {
+    background-color: #dc3545; /* Красный */
+}
+.btn-delete:hover {
+    background-color: #c82333;
+}
+
+/* Класс для скрытия формы обновления */
+.hidden {
+    display: none;
+}
+
+#cancel-update {
+    background-color: #6c757d; /* Серый */
+    margin-top: 10px;
+}
+#cancel-update:hover {
+    background-color: #5a6268;
+}
+/* ... (ваши стили из auth и categories) ... */
+
+/* Стили для Навигации */
+.navbar {
+    background-color: #333;
+    padding: 10px 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+    font-size: 1.1em;
+}
+.navbar a:hover {
+    text-decoration: underline;
+}
+
+/* Стили для Списка Блогов */
+.blog-list-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.blog-item {
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 15px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    display: flex;
+    gap: 15px;
+}
+
+.blog-item img {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.blog-item-content {
+    flex: 1;
+}
+
+.blog-item-content h3 {
+    margin-top: 0;
+}
+
+.blog-item-content a {
+    text-decoration: none;
+    color: #007bff;
+    font-weight: bold;
+}
+.blog-item-content a:hover {
+    text-decoration: underline;
+}
+
+/* Стили для чекбоксов категорий */
+#category-checkboxes {
+    max-height: 150px;
+    overflow-y: auto;
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 4px;
+}
+#category-checkboxes label {
+    display: block;
+    margin-bottom: 5px;
+}
+/* ... (ваши стили из blogs.html) ... */
+
+/* Стили для самого поста */
+.blog-post {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+.blog-post h1 {
+    margin-top: 0;
+}
+.blog-post-meta {
+    font-size: 0.9em;
+    color: #555;
+    margin-bottom: 15px;
+}
+.blog-post-media img,
+.blog-post-media video {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+.blog-post-description {
+    font-size: 1.1em;
+    line-height: 1.6;
+}
+
+/* Стили для секции комментариев */
+.comments-section {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 8px;
+}
+.comments-section h2 {
+    margin-top: 0;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+.comment-item {
+    border-bottom: 1px solid #eee;
+    padding: 10px 0;
+}
+.comment-item:last-child {
+    border-bottom: none;
+}
+.comment-author {
+    font-weight: bold;
+    color: #0056b3;
+}
+.comment-date {
+    font-size: 0.8em;
+    color: #777;
+    margin-left: 10px;
+}
+.comment-text {
+    margin: 5px 0;
+}
+.comment-media img,
+.comment-media video {
+    max-width: 300px;
+    max-height: 200px;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+
+/* Кнопка удаления блога */
+#delete-blog-btn {
+    background-color: #dc3545; /* Красный */
+    margin-top: 15px;
+}
+#delete-blog-btn:hover {
+    background-color: #c82333;
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Управление Категориями</title>
+    <link rel="stylesheet" href="style.css"> </head>
+<body>
+
+    <h1>Управление Категориями</h1>
+
+    <div id="status-message" class="status-message"></div>
+
+    <div class="auth-form">
+        <h2>Создать новую категорию</h2>
+        <form id="create-form" enctype="multipart/form-data">
+            <div class="form-group">
+                <label for="create-name">Название:</label>
+                <input type="text" id="create-name" required>
+            </div>
+            <div class="form-group">
+                <label for="create-logo">Логотип (файл):</label>
+                <input type="file" id="create-logo" accept="image/*" required>
+            </div>
+            <button type="submit">Создать</button>
+        </form>
+    </div>
+
+    <div id="update-section" class="auth-form hidden">
+        <h2>Обновить категорию</h2>
+        <form id="update-form" enctype="multipart/form-data">
+            <input type="hidden" id="update-id">
+            
+            <div class="form-group">
+                <label for="update-name">Новое название:</label>
+                <input type="text" id="update-name" required>
+            </div>
+            <div class="form-group">
+                <label for="update-logo">Новый логотип (необязательно):</label>
+                <input type="file" id="update-logo" accept="image/*">
+            </div>
+            <button type="submit">Обновить</button>
+            <button type="button" id="cancel-update">Отмена</button>
+        </form>
+    </div>
+
+
+    <h2>Список Категорий</h2>
+    <div id="category-list">
+        </div>
+
+    <script src="categories.js"></script>
+</body>
+</html>

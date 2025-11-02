@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Детали Блога</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="blogs.html">Блоги</a>
+        <a href="categories.html">Категории</a>
+        <a href="login.html" id="logout-link">Выйти</a>
+    </nav>
+
+    <div id="status-message" class="status-message"></div>
+
+    <div id="blog-post-container">
+        Загрузка данных блога...
+    </div>
+
+    <div id="comment-form-section" class="auth-form hidden">
+        <h2>Оставить комментарий</h2>
+        <form id="comment-form" enctype="multipart/form-data">
+            
+            <div class="form-group">
+                <label for="comment-text">Ваш комментарий:</label>
+                <textarea id="comment-text" rows="4" required></textarea>
+            </div>
+            
+            <div class="form-group">
+                <label for="comment-image">Прикрепить изображение:</label>
+                <input type="file" id="comment-image" accept="image/*">
+            </div>
+            
+            <div class="form-group">
+                <label for="comment-video">Прикрепить видео:</label>
+                <input type="file" id="comment-video" accept="video/*">
+            </div>
+            
+            <button type="submit">Отправить комментарий</button>
+        </form>
+    </div>
+
+    <script src="blog-detail.js"></script>
+</body>
+</html>
